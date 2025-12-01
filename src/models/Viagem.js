@@ -1,6 +1,5 @@
 import dayjs from 'dayjs';
 
-
 export const ViagemModel = {
   id: '',
   destino: '',
